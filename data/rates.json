@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-02T05:38:42.070315",
+  "updatedAt": "2026-12-03T10:05:02.171789",
   "metrics": [
     {
       "id": "tnx",
       "name": "10-Year Treasury Yield",
-      "value": 5.054,
-      "change": 0.131,
+      "value": 5.076,
+      "change": 0.022,
       "unit": "%",
       "description": "The yield on the benchmark 10-year U.S. Treasury note, a key indicator for mortgage rates.",
       "source": "Yahoo Finance",
@@ -1962,6 +1962,10 @@
         {
           "date": "2026-12-01",
           "value": 5.054
+        },
+        {
+          "date": "2026-12-02",
+          "value": 5.076
         }
       ]
     },
@@ -2604,8 +2608,8 @@
     {
       "id": "mnd_30yr",
       "name": "30-Year Fixed Rate (Daily Survey)",
-      "value": 7.41,
-      "change": 0.1,
+      "value": 7.45,
+      "change": 0.04,
       "unit": "%",
       "description": "Daily survey of mortgage lenders conducted by Mortgage News Daily.",
       "source": "Mortgage News Daily",
@@ -3982,6 +3986,10 @@
         {
           "date": "2026-12-02",
           "value": 7.41
+        },
+        {
+          "date": "2026-12-03",
+          "value": 7.45
         }
       ]
     },
