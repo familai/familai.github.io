@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-03T10:05:02.171789",
+  "updatedAt": "2026-12-04T16:50:17.206528",
   "metrics": [
     {
       "id": "tnx",
       "name": "10-Year Treasury Yield",
-      "value": 5.076,
-      "change": 0.022,
+      "value": 5.0,
+      "change": -0.076,
       "unit": "%",
       "description": "The yield on the benchmark 10-year U.S. Treasury note, a key indicator for mortgage rates.",
       "source": "Yahoo Finance",
@@ -1966,6 +1966,14 @@
         {
           "date": "2026-12-02",
           "value": 5.076
+        },
+        {
+          "date": "2026-12-03",
+          "value": 5.076
+        },
+        {
+          "date": "2026-12-04",
+          "value": 5.0
         }
       ]
     },
@@ -1973,7 +1981,7 @@
       "id": "mortgage30us",
       "name": "30-Year Fixed Mortgage Rate (FRED)",
       "value": 7.21,
-      "change": -0.07,
+      "change": 0.0,
       "unit": "%",
       "description": "Weekly average interest rate on 30-year fixed-rate mortgages.",
       "source": "FRED (St. Louis Fed)",
@@ -2386,6 +2394,10 @@
         {
           "date": "2026-11-25",
           "value": 7.21
+        },
+        {
+          "date": "2026-12-03",
+          "value": 7.21
         }
       ]
     },
@@ -2608,8 +2620,8 @@
     {
       "id": "mnd_30yr",
       "name": "30-Year Fixed Rate (Daily Survey)",
-      "value": 7.45,
-      "change": 0.04,
+      "value": 7.44,
+      "change": -0.01,
       "unit": "%",
       "description": "Daily survey of mortgage lenders conducted by Mortgage News Daily.",
       "source": "Mortgage News Daily",
@@ -3990,6 +4002,10 @@
         {
           "date": "2026-12-03",
           "value": 7.45
+        },
+        {
+          "date": "2026-12-04",
+          "value": 7.44
         }
       ]
     },
@@ -4265,6 +4281,10 @@
         },
         {
           "date": "2026-12-02",
+          "value": 6.875
+        },
+        {
+          "date": "2026-12-04",
           "value": 6.875
         }
       ]
