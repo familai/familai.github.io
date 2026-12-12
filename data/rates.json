@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T01:22:41.487084",
+  "updatedAt": "2026-12-12T23:56:47.954734",
   "metrics": [
     {
       "id": "tnx",
@@ -4068,8 +4068,8 @@
     {
       "id": "chase_30yr",
       "name": "Chase 30-Year Fixed",
-      "value": 6.875,
-      "change": 0.0,
+      "value": 6.75,
+      "change": -0.125,
       "unit": "%",
       "description": "Current 30-Year Fixed Rate from Chase.",
       "source": "Chase",
@@ -4350,6 +4350,10 @@
         {
           "date": "2026-12-11",
           "value": 6.875
+        },
+        {
+          "date": "2026-12-12",
+          "value": 6.75
         }
       ]
     },
