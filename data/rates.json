@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-13T23:40:52.599148",
+  "updatedAt": "2026-12-15T04:53:27.291851",
   "metrics": [
     {
       "id": "tnx",
       "name": "10-Year Treasury Yield",
-      "value": 4.883,
-      "change": -0.046,
+      "value": 4.859,
+      "change": -0.024,
       "unit": "%",
       "description": "The yield on the benchmark 10-year U.S. Treasury note, a key indicator for mortgage rates.",
       "source": "Yahoo Finance",
@@ -1994,6 +1994,10 @@
         {
           "date": "2026-12-11",
           "value": 4.883
+        },
+        {
+          "date": "2026-12-14",
+          "value": 4.859
         }
       ]
     },
@@ -4065,6 +4069,10 @@
         },
         {
           "date": "2026-12-13",
+          "value": 7.25
+        },
+        {
+          "date": "2026-12-15",
           "value": 7.25
         }
       ]
