@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-20T14:18:17.410151",
+  "updatedAt": "2026-12-21T17:48:06.378492",
   "metrics": [
     {
       "id": "tnx",
       "name": "10-Year Treasury Yield",
-      "value": 4.979,
-      "change": 0.008,
+      "value": 5.013,
+      "change": 0.034,
       "unit": "%",
       "description": "The yield on the benchmark 10-year U.S. Treasury note, a key indicator for mortgage rates.",
       "source": "Yahoo Finance",
@@ -2014,6 +2014,10 @@
         {
           "date": "2026-12-18",
           "value": 4.979
+        },
+        {
+          "date": "2026-12-21",
+          "value": 5.013
         }
       ]
     },
@@ -2126,10 +2130,122 @@
       ]
     },
     {
+      "id": "fed_funds",
+      "name": "Federal Funds Rate",
+      "value": 3.88,
+      "change": 0.0,
+      "unit": "%",
+      "description": "Interest rate at which depository institutions trade federal funds.",
+      "source": "FRED (St. Louis Fed)",
+      "category": "indicator",
+      "history": [
+        {
+          "date": "2024-11-01",
+          "value": 4.64
+        },
+        {
+          "date": "2024-12-01",
+          "value": 4.48
+        },
+        {
+          "date": "2025-01-01",
+          "value": 4.33
+        },
+        {
+          "date": "2025-02-01",
+          "value": 4.33
+        },
+        {
+          "date": "2025-03-01",
+          "value": 4.33
+        },
+        {
+          "date": "2025-04-01",
+          "value": 4.33
+        },
+        {
+          "date": "2025-05-01",
+          "value": 4.33
+        },
+        {
+          "date": "2025-06-01",
+          "value": 4.33
+        },
+        {
+          "date": "2025-07-01",
+          "value": 4.33
+        },
+        {
+          "date": "2025-08-01",
+          "value": 4.33
+        },
+        {
+          "date": "2025-09-01",
+          "value": 4.22
+        },
+        {
+          "date": "2025-10-01",
+          "value": 4.09
+        },
+        {
+          "date": "2025-11-01",
+          "value": 3.88
+        },
+        {
+          "date": "2025-12-01",
+          "value": 3.72
+        },
+        {
+          "date": "2026-01-01",
+          "value": 3.64
+        },
+        {
+          "date": "2026-02-01",
+          "value": 3.64
+        },
+        {
+          "date": "2026-03-01",
+          "value": 3.64
+        },
+        {
+          "date": "2026-04-01",
+          "value": 3.64
+        },
+        {
+          "date": "2026-05-01",
+          "value": 3.63
+        },
+        {
+          "date": "2026-06-01",
+          "value": 3.63
+        },
+        {
+          "date": "2026-07-01",
+          "value": 3.63
+        },
+        {
+          "date": "2026-08-01",
+          "value": 3.63
+        },
+        {
+          "date": "2026-09-01",
+          "value": 3.75
+        },
+        {
+          "date": "2026-10-01",
+          "value": 3.88
+        },
+        {
+          "date": "2026-11-01",
+          "value": 3.88
+        }
+      ]
+    },
+    {
       "id": "mnd_30yr",
       "name": "30-Year Fixed Rate (Daily Survey)",
-      "value": 7.37,
-      "change": 0.0,
+      "value": 7.4,
+      "change": 0.03,
       "unit": "%",
       "description": "Daily survey of mortgage lenders conducted by Mortgage News Daily.",
       "source": "Mortgage News Daily",
@@ -3570,6 +3686,10 @@
         {
           "date": "2026-12-20",
           "value": 7.37
+        },
+        {
+          "date": "2026-12-21",
+          "value": 7.4
         }
       ]
     },
@@ -4314,118 +4434,6 @@
         {
           "date": "2026-12-17",
           "value": 7.15
-        }
-      ]
-    },
-    {
-      "id": "fed_funds",
-      "name": "Federal Funds Rate",
-      "value": 3.88,
-      "change": 0.0,
-      "unit": "%",
-      "description": "Interest rate at which depository institutions trade federal funds.",
-      "source": "FRED (St. Louis Fed)",
-      "category": "indicator",
-      "history": [
-        {
-          "date": "2024-11-01",
-          "value": 4.64
-        },
-        {
-          "date": "2024-12-01",
-          "value": 4.48
-        },
-        {
-          "date": "2025-01-01",
-          "value": 4.33
-        },
-        {
-          "date": "2025-02-01",
-          "value": 4.33
-        },
-        {
-          "date": "2025-03-01",
-          "value": 4.33
-        },
-        {
-          "date": "2025-04-01",
-          "value": 4.33
-        },
-        {
-          "date": "2025-05-01",
-          "value": 4.33
-        },
-        {
-          "date": "2025-06-01",
-          "value": 4.33
-        },
-        {
-          "date": "2025-07-01",
-          "value": 4.33
-        },
-        {
-          "date": "2025-08-01",
-          "value": 4.33
-        },
-        {
-          "date": "2025-09-01",
-          "value": 4.22
-        },
-        {
-          "date": "2025-10-01",
-          "value": 4.09
-        },
-        {
-          "date": "2025-11-01",
-          "value": 3.88
-        },
-        {
-          "date": "2025-12-01",
-          "value": 3.72
-        },
-        {
-          "date": "2026-01-01",
-          "value": 3.64
-        },
-        {
-          "date": "2026-02-01",
-          "value": 3.64
-        },
-        {
-          "date": "2026-03-01",
-          "value": 3.64
-        },
-        {
-          "date": "2026-04-01",
-          "value": 3.64
-        },
-        {
-          "date": "2026-05-01",
-          "value": 3.63
-        },
-        {
-          "date": "2026-06-01",
-          "value": 3.63
-        },
-        {
-          "date": "2026-07-01",
-          "value": 3.63
-        },
-        {
-          "date": "2026-08-01",
-          "value": 3.63
-        },
-        {
-          "date": "2026-09-01",
-          "value": 3.75
-        },
-        {
-          "date": "2026-10-01",
-          "value": 3.88
-        },
-        {
-          "date": "2026-11-01",
-          "value": 3.88
         }
       ]
     },
